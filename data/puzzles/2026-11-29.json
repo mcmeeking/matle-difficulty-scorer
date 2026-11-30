@@ -1,0 +1,43 @@
+{
+  "Difficulty": "Hard",
+  "Board": "r .  b . . . .  r\np p p p .  Q p p\n.  b n . . . . .\n. . .  R k . . .\n.  P B .  n . . .\n. .  P . . . . .\nP . . . .  P P P\n. .  K . . . .  R",
+  "Mainline": [
+    "e2e4",
+    "e7e5",
+    "d2d4",
+    "e5d4",
+    "d1d4",
+    "b8c6",
+    "d4d1",
+    "f8b4",
+    "c2c3",
+    "b4a5",
+    "b2b4",
+    "a5b6",
+    "f1c4",
+    "g8f6",
+    "d1f3",
+    "d8e7",
+    "c1g5",
+    "f6e4",
+    "g5e7",
+    "e8e7",
+    "f3f7",
+    "e7d6",
+    "e1c1",
+    "d6e5",
+    "d1d5"
+  ],
+  "HiddenSquares": [
+    "e4",
+    "f6",
+    "e5",
+    "d5",
+    "f7"
+  ],
+  "Message": "This checkmate was played by Jamedu, a member of the Matle community.\n\nWant your games to appear as a puzzle?\nClick the button below to submit your game!",
+  "achievements": [
+    "rook"
+  ],
+  "ShowSubmitPuzzle": true
+}
