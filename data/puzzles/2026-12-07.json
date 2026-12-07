@@ -1,0 +1,52 @@
+{
+  "HiddenSquares": [
+    "g5",
+    "g7",
+    "f6",
+    "c1",
+    "e6"
+  ],
+  "Difficulty": "Medium",
+  "Board": "r . . q . r . .\n. b . n . . p .\np . n . R k . .\n. . b p . . N .\n. p . . . . . .\n. . P Q . . . .\nP P . . . P P P\nR . B . . N K .",
+  "Mainline": [
+    "g1f3",
+    "d7d5",
+    "d2d4",
+    "e7e6",
+    "e2e3",
+    "g8f6",
+    "f1d3",
+    "f8e7",
+    "b1d2",
+    "e8g8",
+    "d1e2",
+    "c7c5",
+    "c2c3",
+    "b8c6",
+    "d4c5",
+    "e7c5",
+    "e3e4",
+    "a7a6",
+    "e1g1",
+    "b7b5",
+    "e4e5",
+    "f6d7",
+    "f1e1",
+    "c8b7",
+    "d2f1",
+    "b5b4",
+    "d3h7",
+    "g8h7",
+    "f3g5",
+    "h7g6",
+    "e2d3",
+    "f7f5",
+    "e5f6",
+    "g6f6",
+    "e1e6"
+  ],
+  "achievements": [
+    "rook"
+  ],
+  "UniqueSolution": true
+}
