@@ -1,0 +1,46 @@
+{
+  "HiddenSquares": [
+    "h8",
+    "h7",
+    "f6",
+    "h6",
+    "c4"
+  ],
+  "Difficulty": "Basic",
+  "Board": "r . b . q r k .\np p p p . . . .\n. . n . . N . Q\n. . n . P p . .\n. . B . . . . .\n. . . . . . . .\nP P P . . P P P\nR . . . . R K .",
+  "Mainline": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d4",
+    "f6e4",
+    "d4e5",
+    "e4c5",
+    "b1c3",
+    "f8e7",
+    "f3g5",
+    "e8g8",
+    "d1h5",
+    "e7g5",
+    "c1g5",
+    "d8e8",
+    "e1g1",
+    "h7h6",
+    "g5h6",
+    "g7h6",
+    "h5g6",
+    "g8h8",
+    "g6h6",
+    "h8g8",
+    "c3d5",
+    "f7f5",
+    "d5f6"
+  ],
+  "achievements": [
+    "double-check"
+  ],
+  "UniqueSolution": false
+}
