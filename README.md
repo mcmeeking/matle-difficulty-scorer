@@ -85,11 +85,10 @@ and commit updates. Local benchmark JSON output is now ignored.
 <!-- BENCHMARK:START -->
 ## Benchmark Results
 
-### Last updated: 2026-12-17
+### Last updated: 2026-12-18
 
 | Date       | Server | Actual Results                 | Actual Tier | Our Rating  | Accuracy | Δ     |
 | ---------- | ------ | ------------------------------ | ----------- | ----------- | -------- | ----- |
-| 2026-11-18 | Hard   | %≤3: 83 · Fail: 1 · Avg: 2.34  | Medium (47) | Medium (63) | ✅ Match | ↑S -O |
 | 2026-11-19 | Basic  | %≤3: 88 · Fail: 5 · Avg: 2.45  | Medium (56) | Medium (34) | ✅ Match | ↓S -O |
 | 2026-11-20 | Medium | %≤3: 59 · Fail: 12 · Avg: 3.35 | Hard (94)   | Medium (61) | ❌ Miss  | ↓S ↓O |
 | 2026-11-21 | Medium | %≤3: 92 · Fail: 0 · Avg: 2.36  | Medium (46) | Medium (53) | ✅ Match | -S -O |
@@ -118,10 +117,11 @@ and commit updates. Local benchmark JSON output is now ignored.
 | 2026-12-14 | Basic  | %≤3: 98 · Fail: 0 · Avg: 1.54  | Basic (21)  | Basic (15)  | ✅ Match | -S -O |
 | 2026-12-15 | Hard   | %≤3: 80 · Fail: 4 · Avg: 2.50  | Medium (56) | Medium (49) | ✅ Match | ↑S -O |
 | 2026-12-16 | Hard   | %≤3: 84 · Fail: 4 · Avg: 2.61  | Medium (59) | Medium (64) | ✅ Match | ↑S -O |
-| 2026-12-17 | Hard   | pending community stats        | Pending     | Medium (37) | -        | -S -O |
+| 2026-12-17 | Hard   | %≤3: 82 · Fail: 1 · Avg: 2.90  | Medium (64) | Medium (37) | ✅ Match | ↑S -O |
+| 2026-12-18 | Medium | pending community stats        | Pending     | Hard (69)   | -        | -S -O |
 
 **Past 30 days accuracy: 21/29 (72%)**
-**Overall accuracy: 195/279 (70%)** across all puzzles with community stats.
+**Overall accuracy: 196/280 (70%)** across all puzzles with community stats.
 
-_Showing the last 30 of 280 puzzles. See git history for older results._
+_Showing the last 30 of 281 puzzles. See git history for older results._
 <!-- BENCHMARK:END -->
